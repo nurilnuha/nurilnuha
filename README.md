@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Nuha 👋
 
-<!--
-**nurilnuha/nurilnuha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Software Engineering student at Universiti Putra Malaysia, focused on frontend development and UI/UX design.
 
-Here are some ideas to get you started:
+**Seeking a software engineering internship, March to August 2027.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[FeedBack](https://github.com/Kisharini/FeedBack-)**: food surplus redistribution platform. I built the vendor dashboard and driver screens in React.
+- **[BinBuddy](https://github.com/Philosamphy/binbuddy)**: recycling tracker and rewards web app. I co-developed the frontend with Laravel and Tailwind CSS.
+- **[DebtSense AI](https://github.com/Kisharini/debt-sense-ai)**: debt risk awareness app. I co-developed the mobile frontend in React Native.
+
+### Skills
+React, React Native, JavaScript, HTML, CSS, Tailwind CSS, PHP, Laravel, Figma, Git
+
+### Contact
+[LinkedIn](https://linkedin.com/in/nuha-ismail) | nuril.nuha27@gmail.com
